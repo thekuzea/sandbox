@@ -12,6 +12,7 @@
     <modules>
         <module>simple-quartz</module>
         <module>spring-quartz</module>
+        <module>state-machine</module>
     </modules>
 
     <properties>
