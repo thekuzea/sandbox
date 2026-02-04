@@ -1,0 +1,28 @@
+billing:
+  job:
+    file-path: spring-quartz/src/main/resources/testdata.csv
+    batch-size: 50
+    trigger:
+      cron-expression: 0/30 * * ? * * *
+      repeat-count: 5
+      repeat-interval-millis: 10000
+      start-delay: 0
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/quartz_db
+    driverClassName: org.postgresql.Driver
+    username: postgres
+    password: quartz123
+  h2:
+    console:
+      enabled: true
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  quartz:
+    job-store-type: jdbc
+    jdbc:
+      initialize-schema: never
