@@ -13,6 +13,7 @@
         <module>simple-quartz</module>
         <module>spring-quartz</module>
         <module>state-machine</module>
+      <module>java-core</module>
     </modules>
 
     <properties>
